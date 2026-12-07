@@ -1,0 +1,1 @@
+Put your compressed video in this folder and name it exactly: video.mp4
